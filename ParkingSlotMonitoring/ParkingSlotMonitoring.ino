@@ -10,7 +10,7 @@
 
 #define BLYNK_TEMPLATE_ID   "TMPL6obgkxVYs"
 #define BLYNK_TEMPLATE_NAME "IOT Parking Slot Monitoring Ultrasonic"
-#define BLYNK_AUTH_TOKEN    "MIZiLfdlfLFOJ6EnltZKky9K0U9m8tke"
+#define BLYNK_AUTH_TOKEN    "YOUR_BLYNK_AUTH_TOKEN"
 
 #include <Wire.h>
 #include <LiquidCrystal_I2C.h>
@@ -37,8 +37,8 @@
                     BLYNK / WIFI CREDENTIALS
 ******************************************************************/
 
-char ssid[] = "shahbaz";
-char pass[] = "88888888";
+char ssid[] = "YOUR_WIFI_NAME";
+char pass[] = "YOUR_WIFI_PASSWORD";
 
 /*****************************************************************
                         LCD CONFIGURATION
